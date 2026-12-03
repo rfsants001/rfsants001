@@ -41,11 +41,11 @@ A Forja é meu diário de treino de força. Dá pra planejar a semana no PC, reg
 
 ## Gatewright
 
-O Gatewright leva as regras do repositório pra dentro do fluxo dos agentes de código. Ele pode bloquear ações como a leitura de um `.env` e registra o motivo no histórico. No desktop, dá pra conectar agentes, acompanhar execuções, revisar mudanças e ver o consumo por dia e por modelo. [Licença MIT](https://github.com/rfsants001/gatewright/blob/main/LICENSE).
+O Gatewright leva as regras do repositório pra dentro do fluxo dos agentes de código. Ele pode bloquear ações como a leitura de um `.env` e registra o motivo no histórico. No desktop, dá pra conectar agentes, acompanhar execuções, revisar mudanças e ver o consumo por dia e por modelo. O desktop tem visual de terminal retrô, com um G animado em ASCII e gráficos segmentados. [Licença MIT](https://github.com/rfsants001/gatewright/blob/main/LICENSE).
 
 <p>
   <a href="https://github.com/rfsants001/gatewright#desktop-screenshots">
-    <img src="profile-assets/gatewright-destaque.svg" width="100%" alt="Gatewright. Regras para agentes de código. Neste exemplo, a regra secret-guard bloqueia a leitura de um arquivo .env." />
+    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/gatewright-desktop-banner.svg" width="100%" alt="Gatewright Desktop em preto e âmbar, com o G em ASCII 3D." />
   </a>
 </p>
 
@@ -54,6 +54,16 @@ O Gatewright leva as regras do repositório pra dentro do fluxo dos agentes de c
   <a href="https://github.com/rfsants001/gatewright"><img src="profile-assets/link-codigo.svg" width="130" height="33" align="absmiddle" alt="Ver código do Gatewright" /></a>
   <a href="https://github.com/rfsants001/gatewright#install"><img src="profile-assets/link-instalacao.svg" width="125" height="33" align="absmiddle" alt="Instalar Gatewright" /></a>
 </p>
+
+<details>
+  <summary>Ver o novo visual do Gatewright</summary>
+  <br />
+  <a href="https://github.com/rfsants001/gatewright#desktop-screenshots">
+    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-project.webp" width="100%" alt="Resumo do Gatewright com o G em ASCII 3D, integrações e custo diário." />
+    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-memory.webp" width="100%" alt="Memória do trabalho no tema retrô preto e âmbar." />
+    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-costs.webp" width="100%" alt="Custos do projeto com gráficos de barras segmentadas." />
+  </a>
+</details>
 
 ## HabitHub
 

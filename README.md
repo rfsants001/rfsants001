@@ -6,100 +6,132 @@ I’m a software developer with a frontend and design background. I build web ap
 
 ## Selected projects
 
+[Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+
 ### Benchport
 
-<p>
-  <a href="https://github.com/rfsants001/benchport#screenshots">
-    <img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/workspace-split.png" width="100%" alt="Benchport workspace showing two process terminals side by side in the Carbon theme." />
-  </a>
-</p>
+<a href="https://github.com/rfsants001/benchport"><img src="profile-assets/benchport-landing-banner.png" width="100%" alt="Benchport Carbon banner with the real Projects screen" /></a>
 
-A desktop workbench for running local services, with project profiles, interactive terminals, dependency-aware sessions and run history. Built with Rust, Tauri, React and TypeScript.
+**Run a local stack from one desktop workspace.**
 
-[Source code](https://github.com/rfsants001/benchport) · [Screenshots](https://github.com/rfsants001/benchport#screenshots)
+I built project profiles, dependency-aware sessions and an interactive terminal for each service. The Split view lets you debug a frontend and API side by side, with run history available after the process exits.
 
-### Forja
+*Rust · Tauri · React · TypeScript*
 
 <p>
-  <a href="https://github.com/rfsants001/forja#telas">
-    <img src="profile-assets/forja-spotlight.webp" width="100%" alt="Forja, diário de treino de força. Prévia do gráfico de evolução no PC e do treino guiado no celular." />
-  </a>
-</p>
-
-A Forja é meu diário de treino de força. Dá pra planejar a semana no PC, registrar séries no celular mesmo offline e acompanhar a evolução da carga. Pra sincronizar os aparelhos, use seu próprio servidor.
-
-<p>
-  <a href="https://github.com/rfsants001/forja"><img src="profile-assets/link-conhecer-forja.svg" width="167" height="33" align="absmiddle" alt="Conhecer a Forja" /></a>
-  <a href="https://github.com/rfsants001/forja#rodar-localmente"><img src="profile-assets/link-rodar-localmente.svg" width="171" height="33" align="absmiddle" alt="Rodar a Forja localmente" /></a>
-  <a href="https://github.com/rfsants001/forja#sincronizar-pc-e-celular"><img src="profile-assets/link-sincronizar.svg" width="214" height="33" align="absmiddle" alt="Sincronizar a Forja no PC e no celular" /></a>
+  <a href="https://github.com/rfsants001/benchport"><img src="profile-assets/landing/benchport-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/benchport#run-from-source"><img src="profile-assets/landing/benchport-action-2.svg" width="201" height="39" alt="Build from source" /></a>
 </p>
 
 <details>
-  <summary>Ver a Forja no desktop e no celular</summary>
+  <summary>See Projects, Split and run history</summary>
   <br />
-  <a href="https://github.com/rfsants001/forja#telas">
-    <img src="profile-assets/forja-desktop-current.webp" width="820" alt="Forja no desktop com o gráfico de carga, a rotina de hoje e a agenda semanal." />
-  </a>
-  <p>
-    <a href="https://github.com/rfsants001/forja#telas"><img src="profile-assets/forja-mobile-current.webp" width="220" alt="Forja no celular com a rotina de hoje e o gráfico de evolução de carga." /></a>
-    <a href="https://github.com/rfsants001/forja#telas"><img src="profile-assets/forja-treino-current.webp" width="220" alt="Treino guiado no celular com registro de séries e carga." /></a>
-  </p>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/projects.png" width="100%" alt="Benchport Projects screen with a registered Storefront project" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/workspace-split.png" width="100%" alt="Storefront and Orders API terminals side by side" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/runs.png" width="100%" alt="Run history with exit status and recorded terminal output" /></a>
 </details>
+
+---
 
 ### Gatewright
 
-O Gatewright leva as regras do repositório pra dentro do fluxo dos agentes de código. Ele pode bloquear ações como a leitura de um `.env` e registra o motivo no histórico. No desktop, dá pra conectar agentes, acompanhar execuções, revisar mudanças e ver o consumo por dia e por modelo. O desktop tem visual de terminal retrô, com um G animado em ASCII e gráficos segmentados. [Licença MIT](https://github.com/rfsants001/gatewright/blob/main/LICENSE).
+<a href="https://github.com/rfsants001/gatewright"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/gatewright-desktop-banner.svg" width="100%" alt="Gatewright desktop banner in black and amber" /></a>
+
+**Give coding agents explicit rules and a review trail.**
+
+I built a desktop app, CLI and MCP server that enforce repository rules around agent actions. The desktop workspace brings integrations, approval flows and the execution history together.
+
+*TypeScript · Electron · CLI · MCP*
 
 <p>
-  <a href="https://github.com/rfsants001/gatewright#desktop-screenshots">
-    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/gatewright-desktop-banner.svg" width="100%" alt="Gatewright Desktop em preto e âmbar, com o G em ASCII 3D." />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/rfsants001/gatewright#desktop-screenshots"><img src="profile-assets/link-telas-desktop.svg" width="168" height="33" align="absmiddle" alt="Ver telas do Gatewright no desktop" /></a>
-  <a href="https://github.com/rfsants001/gatewright"><img src="profile-assets/link-codigo.svg" width="130" height="33" align="absmiddle" alt="Ver código do Gatewright" /></a>
-  <a href="https://github.com/rfsants001/gatewright#install"><img src="profile-assets/link-instalacao.svg" width="125" height="33" align="absmiddle" alt="Instalar Gatewright" /></a>
+  <a href="https://github.com/rfsants001/gatewright"><img src="profile-assets/landing/gatewright-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/gatewright#install"><img src="profile-assets/landing/gatewright-action-2.svg" width="209" height="39" alt="Install Gatewright" /></a>
 </p>
 
 <details>
-  <summary>Ver o novo visual do Gatewright</summary>
+  <summary>See the desktop workspace and review flow</summary>
   <br />
-  <a href="https://github.com/rfsants001/gatewright#desktop-screenshots">
-    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-project.webp" width="100%" alt="Resumo do Gatewright com o G em ASCII 3D, integrações e custo diário." />
-    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-memory.webp" width="100%" alt="Memória do trabalho no tema retrô preto e âmbar." />
-    <img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-costs.webp" width="100%" alt="Custos do projeto com gráficos de barras segmentadas." />
-  </a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-project.webp" width="100%" alt="Gatewright desktop project overview" /></a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-review.webp" width="100%" alt="Change review with an explicit approval action" /></a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-costs.webp" width="100%" alt="Gatewright cost breakdown by model and task" /></a>
 </details>
+
+---
+
+### Forja
+
+<a href="https://github.com/rfsants001/forja"><img src="profile-assets/forja-spotlight.webp" width="100%" alt="Forja banner with a progression chart on desktop and guided training on mobile" /></a>
+
+**Plan strength training on desktop. Log sets at the gym.**
+
+I designed and built an offline-first workout app with a guided mobile training flow and progression based on logged sets. A self-hosted sync option connects desktop and mobile.
+
+*React · TypeScript · PWA*
+
+<p>
+  <a href="https://github.com/rfsants001/forja"><img src="profile-assets/landing/forja-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/forja#install-as-an-app"><img src="profile-assets/landing/forja-action-2.svg" width="201" height="39" alt="Install as an app" /></a>
+  <a href="https://github.com/rfsants001/forja#sync-desktop-and-mobile"><img src="profile-assets/landing/forja-action-3.svg" width="153" height="39" alt="Set up sync" /></a>
+</p>
+
+<details>
+  <summary>See the desktop planner and mobile workout</summary>
+  <br />
+  <a href="https://github.com/rfsants001/forja#screenshots"><img src="profile-assets/forja-desktop-current.webp" width="100%" alt="Forja desktop planner and load chart" /></a>
+  <a href="https://github.com/rfsants001/forja#screenshots"><img src="profile-assets/forja-mobile-current.webp" width="245" alt="Forja on mobile with the current workout routine" /></a>
+  <a href="https://github.com/rfsants001/forja#screenshots"><img src="profile-assets/forja-treino-current.webp" width="245" alt="Mobile guided workout with sets and load" /></a>
+</details>
+
+---
 
 ### HabitHub
 
+<a href="https://github.com/rfsants001/habithub"><img src="profile-assets/habithub-banner.webp" width="100%" alt="HabitHub banner showing the Today screen and weekly progress" /></a>
+
+**Track habits on infrastructure you control.**
+
+I built a self-hosted tracker with quick daily check-ins, weekly targets, contribution-style history and portable backups. It works in a mobile browser.
+
+*React · TypeScript · Fastify · SQLite*
+
 <p>
-  <a href="https://github.com/rfsants001/habithub">
-    <img src="profile-assets/habithub-banner.webp" width="100%" alt="Conheça o HabitHub, meu app de hábitos. Prévia da tela Hoje com o resumo da semana." />
-  </a>
+  <a href="https://github.com/rfsants001/habithub"><img src="profile-assets/landing/habithub-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/habithub#install"><img src="profile-assets/landing/habithub-action-2.svg" width="193" height="39" alt="Install HabitHub" /></a>
 </p>
 
-O HabitHub é meu app pra acompanhar hábitos diários e metas de frequência semanal. Dá pra marcar o que fez, rever o histórico e baixar um backup. Ele roda no navegador e você pode hospedar na sua própria máquina ou servidor.
+<details>
+  <summary>See habit tracking on desktop and mobile</summary>
+  <br />
+  <a href="https://github.com/rfsants001/habithub#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/habithub/main/docs/preview.png" width="100%" alt="HabitHub Today screen on desktop" /></a>
+  <a href="https://github.com/rfsants001/habithub#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/habithub/main/docs/preview-mobile.webp" width="300" alt="HabitHub weekly goals and check-ins in a mobile browser" /></a>
+</details>
 
-<p>
-  <a href="https://github.com/rfsants001/habithub#install"><img src="profile-assets/link-instalacao.svg" width="125" height="33" align="absmiddle" alt="Instalar HabitHub" /></a>
-  <a href="https://github.com/rfsants001/habithub#screenshots"><img src="profile-assets/link-ver-telas.svg" width="132" height="33" align="absmiddle" alt="Ver as telas do HabitHub" /></a>
-</p>
+---
 
 ### Dungeon Forge
 
+<a href="https://github.com/rfsants001/dungeon-forge"><img src="https://raw.githubusercontent.com/rfsants001/dungeon-forge/main/.github/assets/banner.webp" width="100%" alt="Dungeon Forge banner with a generated dungeon map" /></a>
+
+**Generate a dungeon and reveal it room by room.**
+
+I built a D&D 2024 session tool with procedural SVG maps, encounter editing, a GM workspace and a separate player display. Sessions can be prepared and played in the browser.
+
+*JavaScript · SVG · Local browser storage*
+
 <p>
-  <a href="https://github.com/rfsants001/dungeon-forge#telas"><img src="https://raw.githubusercontent.com/rfsants001/dungeon-forge/main/.github/assets/banner.webp" width="100%" alt="Dungeon Forge. Prepare a próxima aventura. Logo, ambientação da forja e mapa gerado no aplicativo." /></a>
+  <a href="https://github.com/rfsants001/dungeon-forge"><img src="profile-assets/landing/dungeon-forge-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/dungeon-forge#rodar-localmente"><img src="profile-assets/landing/dungeon-forge-action-2.svg" width="153" height="39" alt="Run locally" /></a>
+  <a href="https://github.com/rfsants001/dungeon-forge#hospedar"><img src="profile-assets/landing/dungeon-forge-action-3.svg" width="137" height="39" alt="Self-host" /></a>
 </p>
 
-O Dungeon Forge ajuda o mestre a preparar sessões de D&D 2024. Dá pra gerar a masmorra conforme o grupo e a dificuldade, editar criaturas, baús e armadilhas e mostrar aos jogadores a imagem de uma criatura ou as salas reveladas. A ficha fica na mesa do mestre. O MVP roda no navegador com HTML, CSS, JavaScript e mapa SVG, salva no próprio dispositivo e pode ser hospedado no seu servidor.
+<details>
+  <summary>See the GM workspace and player view</summary>
+  <br />
+  <a href="https://github.com/rfsants001/dungeon-forge#telas"><img src="https://raw.githubusercontent.com/rfsants001/dungeon-forge/main/.github/assets/mesa-do-mestre.webp" width="100%" alt="GM workspace with dungeon map and encounter editor" /></a>
+  <a href="https://github.com/rfsants001/dungeon-forge#telas"><img src="https://raw.githubusercontent.com/rfsants001/dungeon-forge/main/.github/assets/tela-jogadores.webp" width="100%" alt="Player display with an encounter revealed" /></a>
+</details>
 
-<p>
-  <a href="https://github.com/rfsants001/dungeon-forge"><img src="profile-assets/link-codigo.svg" width="130" height="33" align="absmiddle" alt="Ver código do Dungeon Forge" /></a>
-  <a href="https://github.com/rfsants001/dungeon-forge#rodar-localmente"><img src="profile-assets/link-rodar-localmente.svg" width="171" height="33" align="absmiddle" alt="Rodar o Dungeon Forge localmente" /></a>
-  <a href="https://github.com/rfsants001/dungeon-forge/blob/main/LICENSE"><img src="profile-assets/link-licenca-mit.svg" width="136" height="33" align="absmiddle" alt="Licença MIT do Dungeon Forge" /></a>
-</p>
+---
 
 ## What I work with
 

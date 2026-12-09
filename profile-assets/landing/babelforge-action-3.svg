@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="39" viewBox="0 0 193 39">
+  <rect x="0.5" y="0.5" width="192" height="38" rx="7" fill="#21180f" stroke="#c37e42"/>
+  <path d="M18.5 13v9m-4-4 4 4 4-4M12 23v3h13v-3" fill="none" stroke="#ffbf82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="24.5" fill="#ffe3c6" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Install on Windows</text>
+</svg>

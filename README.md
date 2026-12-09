@@ -6,7 +6,32 @@ I’m a software developer with a frontend and design background. I build web ap
 
 ## Selected projects
 
-[Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+[Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+
+### Babelforge
+
+<a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/babelforge-landing-banner.png" width="100%" alt="Babelforge’s amber Windows home screen with a pixel-art cartridge and collapsible sidebar" /></a>
+
+**Translate game text and share a Windows installer.**
+
+I built a desktop workflow for checking game compatibility, choosing a translation AI, reviewing the text side by side, and exporting an installer players can run offline.
+
+*TypeScript · Angular · Electron · Rust*
+
+<p>
+  <a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/landing/babelforge-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="profile-assets/landing/babelforge-action-2.svg" width="224" height="39" alt="See Windows screenshots" /></a>
+  <a href="https://github.com/rfsants001/babelforge#install-on-windows"><img src="profile-assets/landing/babelforge-action-3.svg" width="193" height="39" alt="Install on Windows" /></a>
+</p>
+
+<details>
+  <summary>See translation progress and the editor</summary>
+  <br />
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/project.png" width="100%" alt="Babelforge project screen with a completed translation and provider settings" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/editor.png" width="100%" alt="Babelforge editor comparing English and Brazilian Portuguese text" /></a>
+</details>
+
+---
 
 ### Benchport
 

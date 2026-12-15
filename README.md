@@ -6,7 +6,25 @@ I’m a software developer with a frontend and design background. I build web ap
 
 ## Selected projects
 
-[Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+[Grimório](#grimório) · [Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+
+### Grimório
+
+<a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/grimorio-moonlit-desk.png" width="100%" alt="Grimório’s moon and book emblem beside the Windows notebook editor" /></a>
+
+**A personal notebook for studying occult traditions.**
+
+I built a Windows app where readers can follow a study path, compare historical sources and keep illustrated Markdown pages in a local folder. A lunar calendar connects ritual records with the materials on hand. An optional AI tutor can review a passage or suggest what to study next.
+
+*TypeScript · React · Ant Design · Electron · Node.js*
+
+<p>
+  <a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/landing/grimorio-repository.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/grimorio#screenshots"><img src="profile-assets/landing/grimorio-screens.svg" width="205" height="39" alt="See the notebook" /></a>
+  <a href="https://github.com/rfsants001/grimorio#build-on-windows"><img src="profile-assets/landing/grimorio-windows.svg" width="205" height="39" alt="Build on Windows" /></a>
+</p>
+
+---
 
 ### Babelforge
 

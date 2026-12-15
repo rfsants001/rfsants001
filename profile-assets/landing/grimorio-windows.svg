@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="39" viewBox="0 0 205 39">
+<rect x=".5" y=".5" width="204" height="38" rx="8" fill="#18332a" stroke="#ab935f"/>
+<path transform="translate(22 20)" d="M0 -9Q1 -1 7 0Q1 1 0 9Q-1 1 -7 0Q-1 -1 0 -9" fill="#dac18f"/>
+<text x="40" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="15" fill="#dac18f">Build on Windows</text></svg>

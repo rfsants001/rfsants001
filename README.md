@@ -53,25 +53,25 @@ I built a Windows app where readers can follow a study path, compare historical 
 
 ### Babelforge
 
-<a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/babelforge-landing-banner.png" width="100%" alt="Babelforge’s amber Windows home screen with a pixel-art cartridge and collapsible sidebar" /></a>
+<a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/babelforge-sunset.png" width="100%" alt="Babelforge — Translate PC and retro games. The pixel B logo and a traveler overlooking a castle at sunset beside the Windows game library." /></a>
 
-**Translate game text and share a Windows installer.**
+**Translate a game and share the patch.**
 
-I built a desktop workflow for checking game compatibility, choosing a translation AI, reviewing the text side by side, and exporting an installer players can run offline.
+I built a Windows app that checks which game files it can read, translates dialogue with AI and lets you review each line alongside the original. For supported PC games, it builds an offline installer. For retro games, it saves a patch and a separate copy to test in an emulator.
 
 *TypeScript · Angular · Electron · Rust*
 
 <p>
-  <a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/landing/babelforge-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="profile-assets/landing/babelforge-action-2.svg" width="224" height="39" alt="See Windows screenshots" /></a>
-  <a href="https://github.com/rfsants001/babelforge#install-on-windows"><img src="profile-assets/landing/babelforge-action-3.svg" width="193" height="39" alt="Install on Windows" /></a>
+  <a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/landing/babelforge-repository.svg" width="194" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="profile-assets/landing/babelforge-screens.svg" width="226" height="39" alt="See Windows screenshots" /></a>
+  <a href="https://github.com/rfsants001/babelforge#install-on-windows"><img src="profile-assets/landing/babelforge-windows.svg" width="190" height="39" alt="Install on Windows" /></a>
 </p>
 
 <details>
   <summary>See translation progress and the editor</summary>
   <br />
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/project.png" width="100%" alt="Babelforge project screen with a completed translation and provider settings" /></a>
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/editor.png" width="100%" alt="Babelforge editor comparing English and Brazilian Portuguese text" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/translation-complete.png" width="100%" alt="Babelforge project screen with a completed translation and provider settings" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/dialogue-review.png" width="100%" alt="Babelforge editor comparing English and Brazilian Portuguese text" /></a>
 </details>
 
 ---

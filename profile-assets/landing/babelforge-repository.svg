@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="39" viewBox="0 0 194 39" role="img" aria-label="Explore repository">
+  <g shape-rendering="crispEdges">
+    <path fill="#6f3317" d="M4 3H190v2h2v2h2v28h-2v2h-2v2H4v-2h-2v-2H0V7h2v-2h2z"/>
+    <path fill="#ffd58e" d="M4 0H190v2h2v2h2v28h-2v2h-2v2H4v-2h-2v-2H0V4h2v-2h2z"/>
+    <path fill="#ffab4c" d="M5 1H189v2h2v2h2v26h-2v2h-2v2H5v-2h-2v-2H1V5h2v-2h2z"/>
+    <path transform="translate(18 10)" fill="#251206" fill-rule="evenodd" d="M6 2H4v2H2v2H0v4h2v2h2v2h2v-3H4V9H2V7h2V5h2zM10 2h2v2h2v2h2v4h-2v2h-2v2h-2v-3h2V9h2V7h-2V5h-2z"/>
+  </g>
+  <text x="109" y="23.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" fill="#251206">Explore repository</text>
+</svg>

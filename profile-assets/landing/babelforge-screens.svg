@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="39" viewBox="0 0 226 39" role="img" aria-label="See Windows screenshots">
+  <g shape-rendering="crispEdges">
+    <path fill="#6b3723" d="M4 3H222v2h2v2h2v28h-2v2h-2v2H4v-2h-2v-2H0V7h2v-2h2z"/>
+    <path fill="#ffb55b" d="M4 0H222v2h2v2h2v28h-2v2h-2v2H4v-2h-2v-2H0V4h2v-2h2z"/>
+    <path fill="#27151c" d="M5 1H221v2h2v2h2v26h-2v2h-2v2H5v-2h-2v-2H1V5h2v-2h2z"/>
+    <path transform="translate(16 10)" fill="#ffb55b" fill-rule="evenodd" d="M0 1h16v14H0zM2 3v10h12V3z M3 4h3v3H3z M2 12v-2h2V8h2v2h2V8h2V6h2v2h2v4z"/>
+  </g>
+  <text x="125" y="23.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14" fill="#ffda9e">See Windows screenshots</text>
+</svg>

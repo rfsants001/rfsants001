@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="39" viewBox="0 0 192 39" role="img" aria-label="Build from source">
+  <g shape-rendering="crispEdges">
+    <path fill="#773833" d="M4 3H188v2h2v2h2v28h-2v2h-2v2H4v-2H2v-2H0V7h2V5h2z"/>
+    <path fill="#ffac72" d="M4 0H188v2h2v2h2v28h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+    <path fill="#25202d" d="M5 1H187v2h2v2h2v26h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/>
+    <path transform="translate(17 10)" fill="#ffca95" fill-rule="evenodd" d="M0 1h3v2h2v2h2v2h2v2H7v2H5v2H3v2H0v-3h2v-2h2V8h2V7H4V5H2V4H0zM9 13h7v2H9z"/>
+  </g>
+  <text x="108" y="23.3" text-anchor="middle" fill="#ffca95" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14">Build from source</text>
+</svg>

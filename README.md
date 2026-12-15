@@ -78,25 +78,26 @@ I built a Windows app that checks which game files it can read, translates dialo
 
 ### Benchport
 
-<a href="https://github.com/rfsants001/benchport"><img src="profile-assets/benchport-landing-banner.png" width="100%" alt="Benchport Carbon banner with the real Projects screen" /></a>
+<a href="https://github.com/rfsants001/benchport"><img src="profile-assets/benchport-landing-banner.png" width="100%" alt="Benchport’s pixel B above a sunset harbor, next to the desktop app running two services in Split view" /></a>
 
-**Run a local stack from one desktop workspace.**
+**Open the tools for a project in one session.**
 
-I built project profiles, dependency-aware sessions and an interactive terminal for each service. The Split view lets you debug a frontend and API side by side, with run history available after the process exits.
+I designed and built a desktop launcher for development, design and video editing. A session can open an editor, a media folder and a review link, or start a web app and its API in WSL. I built the launch checklist so you can see what’s missing before you start.
 
-*Rust · Tauri · React · TypeScript*
+*Rust · Tauri · React · TypeScript · SQLite*
 
 <p>
-  <a href="https://github.com/rfsants001/benchport"><img src="profile-assets/landing/benchport-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/benchport#run-from-source"><img src="profile-assets/landing/benchport-action-2.svg" width="201" height="39" alt="Build from source" /></a>
+  <a href="https://github.com/rfsants001/benchport"><img src="profile-assets/landing/benchport-action-1.svg" width="194" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="profile-assets/landing/benchport-action-2.svg" width="209" height="39" alt="See desktop screens" /></a>
+  <a href="https://github.com/rfsants001/benchport#run-from-source"><img src="profile-assets/landing/benchport-action-3.svg" width="192" height="39" alt="Build from source" /></a>
 </p>
 
 <details>
-  <summary>See Projects, Split and run history</summary>
+  <summary>See saved sessions, the split terminal and a video editing setup</summary>
   <br />
-  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/projects.png" width="100%" alt="Benchport Projects screen with a registered Storefront project" /></a>
-  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/workspace-split.png" width="100%" alt="Storefront and Orders API terminals side by side" /></a>
-  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/runs.png" width="100%" alt="Run history with exit status and recorded terminal output" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/session-launcher.png" width="100%" alt="Development, design and editing routines in the Sessions view" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/workspace-telemetry.png" width="100%" alt="Split workspace showing the storefront and API with live CPU and memory graphs" /></a>
+  <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/video-session-paper.png" width="100%" alt="Adding a media folder to a video editing session in the Paper theme" /></a>
 </details>
 
 ---

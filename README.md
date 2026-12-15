@@ -6,7 +6,32 @@ I’m a software developer with a frontend and design background. I build web ap
 
 ## Selected projects
 
-[Grimório](#grimório) · [Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+[Tandem](#tandem) · [Grimório](#grimório) · [Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+
+### Tandem
+
+<a href="https://github.com/rfsants001/tandem"><img src="profile-assets/tandem-landing-banner.png" width="100%" alt="Tandem’s mint pixel logo and the 3D character studio with a knight running" /></a>
+
+**Bring a friend into a single-player game.**
+
+I built a Windows app that checks a game build against available co-op mods, lets players preview animated characters and prepares a session over LAN or a private VPN. The compatibility view shows which interactions each mod can share.
+
+*TypeScript · Electron · Three.js · C#*
+
+<p>
+  <a href="https://github.com/rfsants001/tandem"><img src="profile-assets/landing/tandem-action-1.svg" width="192" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="profile-assets/landing/tandem-action-2.svg" width="244" height="39" alt="See Windows screenshots" /></a>
+  <a href="https://github.com/rfsants001/tandem#build-from-source"><img src="profile-assets/landing/tandem-action-3.svg" width="189" height="39" alt="Build from source" /></a>
+</p>
+
+<details>
+  <summary>See the game library and co-op session setup</summary>
+  <br />
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/arcade-library.png" width="100%" alt="Tandem’s Windows game library with sample data and a pixel-art museum" /></a>
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/lan-lobby.png" width="100%" alt="A sample host session with invite controls and save options" /></a>
+</details>
+
+---
 
 ### Grimório
 

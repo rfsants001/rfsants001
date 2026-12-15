@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="39" viewBox="0 0 192 39">
+  <rect width="192" height="39" rx="7" fill="#76ffde"/>
+  <path d="M15 19.5h11m-5-5 5 5-5 5" fill="none" stroke="#12142b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="24.5" fill="#12142b" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Explore repository</text>
+</svg>

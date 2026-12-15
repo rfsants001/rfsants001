@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="189" height="39" viewBox="0 0 189 39">
+  <rect width="189" height="39" rx="7" fill="#ff93d8"/>
+  <path d="M17 15l-5 5 5 5m7-10 5 5-5 5m-2-12-3 14" fill="none" stroke="#12142b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="24.5" fill="#12142b" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Build from source</text>
+</svg>

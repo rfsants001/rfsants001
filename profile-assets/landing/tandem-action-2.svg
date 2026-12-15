@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="39" viewBox="0 0 244 39">
+  <rect width="244" height="39" rx="7" fill="#c8b7ff"/>
+  <path d="M13 13h15v12H13z M14 23l4-4 3 3 3-4 4 5 M17 16h1" fill="none" stroke="#12142b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="24.5" fill="#12142b" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">See Windows screenshots</text>
+</svg>

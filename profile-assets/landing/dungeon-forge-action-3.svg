@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="137" height="39" viewBox="0 0 137 39">
-  <rect x="0.5" y="0.5" width="136" height="38" rx="7" fill="#242229" stroke="#dabc89"/>
-  <path d="M15 19.5h7m-3.5-3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#f7ece4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="34" y="24.5" fill="#f7ece4" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Self-host</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="39" viewBox="0 0 137 39" role="img" aria-label="Self-host">
+  <rect x=".5" y=".5" width="136" height="38" rx="8" fill="#211c26" stroke="#ad8958"/>
+  <path transform="translate(21 19.5)" d="M0-9L8-4V4L0 9-8 4V-4ZM0-9L-5 3H5ZM-8-4L-5 3 0 9 5 3 8-4" fill="none" stroke="#dabc89" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#fff6ea">Self-host</text>
 </svg>

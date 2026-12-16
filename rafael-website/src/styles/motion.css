@@ -1,0 +1,63 @@
+.cursor {
+  animation: blink 1s steps(2, end) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.glitch:hover,
+.glitch.run {
+  animation: split 200ms var(--ease-steps);
+}
+@keyframes split {
+  50% {
+    transform: translateX(1px);
+    text-shadow:
+      2px 0 var(--danger),
+      -2px 0 var(--ok);
+  }
+}
+.boot {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--modal);
+  display: grid;
+  place-content: center;
+  background: var(--bg);
+  animation: boot var(--dur-boot) both;
+}
+@keyframes boot {
+  0% {
+    transform: scaleY(0.01);
+  }
+  20%,
+  65% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+[data-motion="off"] *,
+[data-motion="off"] *:before,
+[data-motion="off"] *:after,
+html[data-motion="off"]::view-transition-group(*),
+html[data-motion="off"]::view-transition-old(*),
+html[data-motion="off"]::view-transition-new(*) {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+    transition: none !important;
+  }
+}

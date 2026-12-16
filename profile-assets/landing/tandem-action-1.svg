@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="39" viewBox="0 0 192 39">
-  <rect width="192" height="39" rx="7" fill="#76ffde"/>
-  <path d="M15 19.5h11m-5-5 5 5-5 5" fill="none" stroke="#12142b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="38" y="24.5" fill="#12142b" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Explore repository</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="39" viewBox="0 0 192 39" role="img" aria-label="Explore repository">
+  <rect x=".5" y=".5" width="191" height="38" rx="8" fill="#76ffde" stroke="#bba5ff"/>
+  <path transform="translate(21 19.5)" d="M-8-4H-6V-6H6V-4H8V5H5L2 2H-2L-5 5H-8ZM-6-1H-2M-4-3V1M3 0H3.2M5-2H5.2" fill="none" stroke="#12142b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#12142b">Explore repository</text>
 </svg>

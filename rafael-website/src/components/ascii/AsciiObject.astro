@@ -1,0 +1,86 @@
+---
+import { frame } from "../../lib/ascii/render-text";
+import type { Shape } from "../../lib/ascii/shapes";
+import type { Ramp } from "../../lib/ascii/ramps";
+interface Props {
+  shape: Shape;
+  size?: string;
+  color?: string;
+  speed?: number;
+  ramp?: Ramp;
+  interactive?: boolean;
+  label?: string;
+  fps?: number;
+}
+const {
+  shape,
+  size = "100%",
+  color = "var(--fg)",
+  speed = 0.42,
+  ramp = "ascii",
+  interactive = true,
+  label,
+  fps = 30,
+} = Astro.props;
+---
+
+<div
+  class:list={["object", { logo: shape === "logo" }]}
+  style={{ width: size, color }}
+  role={label ? "img" : undefined}
+  aria-label={label}
+  aria-hidden={!label}
+>
+  <pre aria-hidden="true">{frame(shape,ramp)}</pre>
+  <canvas
+    aria-hidden="true"
+    data-shape={shape}
+    data-speed={speed}
+    data-interactive={String(interactive)}
+    data-ramp={ramp}
+    data-fps={fps}
+  ></canvas>
+</div>
+<script>
+  import { mount } from "../../lib/ascii/render-canvas";
+  document
+    .querySelectorAll<HTMLCanvasElement>("canvas[data-shape]")
+    .forEach(mount);
+</script>
+<style>
+  .object {
+    container-type: inline-size;
+    aspect-ratio: 1.18;
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+  }
+  .logo {
+    aspect-ratio: 5.7;
+  }
+  pre,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  pre {
+    font-size: 1.95cqw;
+    line-height: 1.03;
+    overflow: hidden;
+  }
+  .logo pre {
+    font-size: 1.12cqw;
+    line-height: 0.62;
+  }
+  .ready pre {
+    visibility: hidden;
+  }
+  canvas[data-interactive="true"] {
+    cursor: grab;
+  }
+  canvas:active {
+    cursor: grabbing;
+  }
+</style>

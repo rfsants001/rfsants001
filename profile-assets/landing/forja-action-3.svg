@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="153" height="39" viewBox="0 0 153 39">
-  <rect x="0.5" y="0.5" width="152" height="38" rx="7" fill="#242229" stroke="#efb59d"/>
-  <path d="M15 19.5h7m-3.5-3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#f7ece4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="34" y="24.5" fill="#f7ece4" font-family="system-ui, Arial, sans-serif" font-size="14" font-weight="650">Set up sync</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="39" viewBox="0 0 153 39" role="img" aria-label="Set up sync">
+  <rect x=".5" y=".5" width="152" height="38" rx="8" fill="#251c1e" stroke="#c5816b"/>
+  <path transform="translate(21 19.5)" d="M-9 0H9M-7-3V3M-4-6V6M4-6V6M7-3V3" fill="none" stroke="#efb59d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#fff6ea">Set up sync</text>
 </svg>

@@ -1,0 +1,85 @@
+---
+interface Props {
+  variant?: "noise" | "rain" | "grid" | "off";
+}
+---
+
+<canvas aria-hidden="true" data-field={Astro.props.variant ?? "noise"}></canvas>
+<style>
+  canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: var(--background);
+    pointer-events: none;
+    opacity: 0.09;
+    color: var(--fg);
+  }
+  :global([data-theme="paper"]) canvas {
+    opacity: 0.045;
+  }
+</style>
+<script>
+  import { surface } from "../../lib/ascii/render-canvas";
+  import { simplex } from "../../lib/noise/simplex";
+  document.querySelectorAll<HTMLCanvasElement>("[data-field]").forEach((c) => {
+    let t = 0,
+      x = -1,
+      y = -1;
+    window.addEventListener("pointermove", (e) => {
+      x = e.clientX / innerWidth;
+      y = e.clientY / innerHeight;
+    });
+    surface(
+      c,
+      (w, h, r, dt) => {
+        t += dt;
+        if (c.dataset.field === "off") return [];
+        return Array.from({ length: h }, (_, j) => {
+          let line = "";
+          for (let i = 0; i < w; i++) {
+            const d = Math.hypot((i - x * w) * r, j - y * h),
+              u = (j - h * 0.28) / h;
+            switch (c.dataset.field) {
+              case "grid":
+                line +=
+                  u < 0.03
+                    ? " "
+                    : Math.abs(((i - w / 2) / u) % 16) < 0.95
+                      ? "|"
+                      : (3 / u + t * 0.35) % 1 < 0.08
+                        ? "-"
+                        : " ";
+                break;
+              case "rain":
+                line +=
+                  Math.sin(i * 738.5) > 0.7 &&
+                  (j - t * (2 + (i % 5)) + i * i * 19 + 1e7) % 29 < 3
+                    ? "01:+."[(i + j) % 5]
+                    : " ";
+                break;
+              default:
+                line += "    ..:~+*#"[
+                  Math.max(
+                    0,
+                    Math.min(
+                      10,
+                      Math.floor(
+                        4.5 +
+                          simplex(i * 0.05, j * 0.1, t * 0.12) * 5 +
+                          Math.sin(d - t * 3) * 3 * Math.exp(-d / 5),
+                      ),
+                    ),
+                  )
+                ];
+            }
+          }
+          return line;
+        });
+      },
+      12,
+      true,
+    );
+  });
+</script>

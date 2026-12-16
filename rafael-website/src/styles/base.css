@@ -1,0 +1,140 @@
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./themes.css";
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 9rem;
+  scrollbar-color: var(--fg-muted) var(--bg);
+  background: var(--bg);
+  color: var(--fg);
+  font: 100%/1.5 var(--mono);
+}
+body,
+h1,
+h2,
+h3,
+p,
+figure,
+pre {
+  margin: 0;
+}
+body {
+  isolation: isolate;
+  overflow-wrap: anywhere;
+}
+::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+a {
+  color: inherit;
+  text-decoration: dotted underline;
+  text-underline-offset: 0.25em;
+}
+a:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+h1,
+h2,
+h3,
+.display {
+  font: 400 var(--t24)/1.12 var(--display);
+  letter-spacing: -0.03em;
+}
+h1 {
+  font-size: clamp(var(--t32), 6vw, var(--t72));
+}
+h2 {
+  font-size: clamp(var(--t24), 4vw, var(--t48));
+}
+p {
+  max-width: 72ch;
+}
+small,
+.small {
+  font-size: var(--t14);
+}
+.muted {
+  color: var(--fg-muted);
+}
+.accent {
+  color: var(--accent);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+}
+.between {
+  justify-content: space-between;
+}
+button,
+input,
+textarea,
+select {
+  border-radius: 0;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--fg-muted);
+  padding: var(--s1);
+  max-width: 100%;
+  caret-color: var(--accent);
+}
+button,
+select,
+summary {
+  cursor: pointer;
+}
+button:hover,
+button[aria-pressed="true"] {
+  background: var(--fg);
+  color: var(--bg);
+}
+button:active {
+  transform: translateY(1px);
+}
+:disabled {
+  cursor: not-allowed;
+  color: var(--fg-muted);
+  border-style: dashed;
+}
+pre {
+  overflow: auto;
+  font-family: var(--mono);
+}
+[hidden] {
+  display: none !important;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+html[data-theme="paper"] {
+  background: repeating-linear-gradient(
+    var(--bg) 0 24px,
+    color-mix(in srgb, var(--line) 14%, var(--bg)) 24px 48px
+  );
+}
+@media (max-width: 360px) {
+  html {
+    font-size: 93.75%;
+  }
+}
+@media (min-width: 1440px) {
+  html {
+    font-size: 106.25%;
+  }
+}

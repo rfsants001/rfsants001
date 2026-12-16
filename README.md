@@ -6,75 +6,35 @@ I’m a software developer with a frontend and design background. I build web ap
 
 ## Selected projects
 
-[Tandem](#tandem) · [Grimório](#grimório) · [Babelforge](#babelforge) · [Benchport](#benchport) · [Gatewright](#gatewright) · [Forja](#forja) · [HabitHub](#habithub) · [Dungeon Forge](#dungeon-forge)
+- **[Developer tools](#developer-tools)** · [Gatewright](#gatewright) · [Benchport](#benchport)
+- **[Health and wellness](#health-and-wellness)** · [Forja](#forja) · [HabitHub](#habithub)
+- **[Study and research](#study-and-research)** · [Grimório](#grimório)
+- **[Games and tabletop RPGs](#games-and-tabletop-rpgs)** · [Tandem](#tandem) · [Babelforge](#babelforge) · [Dungeon Forge](#dungeon-forge)
 
-### Tandem
+## Developer tools
 
-<a href="https://github.com/rfsants001/tandem"><img src="profile-assets/tandem-landing-banner.png" width="100%" alt="Tandem’s mint pixel logo and the 3D character studio with a knight running" /></a>
+### Gatewright
 
-**Bring a friend into a single-player game.**
+<a href="https://github.com/rfsants001/gatewright"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/gatewright-desktop-banner.svg" width="100%" alt="Gatewright desktop banner in black and amber" /></a>
 
-I built a Windows app that checks a game build against available co-op mods, lets players preview animated characters and prepares a session over LAN or a private VPN. The compatibility view shows which interactions each mod can share.
+**Give coding agents explicit rules and a review trail.**
 
-*TypeScript · Electron · Three.js · C#*
+I built a desktop app, CLI and MCP server that enforce repository rules around agent actions. The desktop workspace brings integrations, approval flows and the execution history together.
+
+*TypeScript · Electron · CLI · MCP*
 
 <p>
-  <a href="https://github.com/rfsants001/tandem"><img src="profile-assets/landing/tandem-action-1.svg" width="192" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="profile-assets/landing/tandem-action-2.svg" width="244" height="39" alt="See Windows screenshots" /></a>
-  <a href="https://github.com/rfsants001/tandem#build-from-source"><img src="profile-assets/landing/tandem-action-3.svg" width="189" height="39" alt="Build from source" /></a>
+  <a href="https://github.com/rfsants001/gatewright"><img src="profile-assets/landing/gatewright-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/gatewright#install"><img src="profile-assets/landing/gatewright-action-2.svg" width="209" height="39" alt="Install Gatewright" /></a>
 </p>
 
 <details>
-  <summary>See the game library and co-op session setup</summary>
+  <summary>See the desktop workspace and review flow</summary>
   <br />
-  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/arcade-library.png" width="100%" alt="Tandem’s Windows game library with sample data and a pixel-art museum" /></a>
-  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/lan-lobby.png" width="100%" alt="A sample host session with invite controls and save options" /></a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-project.webp" width="100%" alt="Gatewright desktop project overview" /></a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-review.webp" width="100%" alt="Change review with an explicit approval action" /></a>
+  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-costs.webp" width="100%" alt="Gatewright cost breakdown by model and task" /></a>
 </details>
-
----
-
-### Grimório
-
-<a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/grimorio-moonlit-desk.png" width="100%" alt="Grimório’s moon and book emblem beside the Windows notebook editor" /></a>
-
-**A personal notebook for studying occult traditions.**
-
-I built a Windows app where readers can follow a study path, compare historical sources and keep illustrated Markdown pages in a local folder. A lunar calendar connects ritual records with the materials on hand. An optional AI tutor can review a passage or suggest what to study next.
-
-*TypeScript · React · Ant Design · Electron · Node.js*
-
-<p>
-  <a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/landing/grimorio-repository.svg" width="209" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/grimorio#screenshots"><img src="profile-assets/landing/grimorio-screens.svg" width="205" height="39" alt="See the notebook" /></a>
-  <a href="https://github.com/rfsants001/grimorio#build-on-windows"><img src="profile-assets/landing/grimorio-windows.svg" width="205" height="39" alt="Build on Windows" /></a>
-</p>
-
----
-
-### Babelforge
-
-<a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/babelforge-sunset.png" width="100%" alt="Babelforge — Translate PC and retro games. The pixel B logo and a traveler overlooking a castle at sunset beside the Windows game library." /></a>
-
-**Translate a game and share the patch.**
-
-I built a Windows app that checks which game files it can read, translates dialogue with AI and lets you review each line alongside the original. For supported PC games, it builds an offline installer. For retro games, it saves a patch and a separate copy to test in an emulator.
-
-*TypeScript · Angular · Electron · Rust*
-
-<p>
-  <a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/landing/babelforge-repository.svg" width="194" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="profile-assets/landing/babelforge-screens.svg" width="226" height="39" alt="See Windows screenshots" /></a>
-  <a href="https://github.com/rfsants001/babelforge#install-on-windows"><img src="profile-assets/landing/babelforge-windows.svg" width="190" height="39" alt="Install on Windows" /></a>
-</p>
-
-<details>
-  <summary>See translation progress and the editor</summary>
-  <br />
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/translation-complete.png" width="100%" alt="Babelforge project screen with a completed translation and provider settings" /></a>
-  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/dialogue-review.png" width="100%" alt="Babelforge editor comparing English and Brazilian Portuguese text" /></a>
-</details>
-
----
 
 ### Benchport
 
@@ -100,32 +60,9 @@ I designed and built a desktop launcher for development, design and video editin
   <a href="https://github.com/rfsants001/benchport#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/benchport/main/.github/images/video-session-paper.png" width="100%" alt="Adding a media folder to a video editing session in the Paper theme" /></a>
 </details>
 
----
+[Back to projects](#selected-projects)
 
-### Gatewright
-
-<a href="https://github.com/rfsants001/gatewright"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/gatewright-desktop-banner.svg" width="100%" alt="Gatewright desktop banner in black and amber" /></a>
-
-**Give coding agents explicit rules and a review trail.**
-
-I built a desktop app, CLI and MCP server that enforce repository rules around agent actions. The desktop workspace brings integrations, approval flows and the execution history together.
-
-*TypeScript · Electron · CLI · MCP*
-
-<p>
-  <a href="https://github.com/rfsants001/gatewright"><img src="profile-assets/landing/gatewright-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/gatewright#install"><img src="profile-assets/landing/gatewright-action-2.svg" width="209" height="39" alt="Install Gatewright" /></a>
-</p>
-
-<details>
-  <summary>See the desktop workspace and review flow</summary>
-  <br />
-  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-project.webp" width="100%" alt="Gatewright desktop project overview" /></a>
-  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-review.webp" width="100%" alt="Change review with an explicit approval action" /></a>
-  <a href="https://github.com/rfsants001/gatewright#desktop-and-terminal"><img src="https://raw.githubusercontent.com/rfsants001/gatewright/c21bf09825fa5e8c07f11babc7e285f5d937a011/docs/screenshots/gatewright-costs.webp" width="100%" alt="Gatewright cost breakdown by model and task" /></a>
-</details>
-
----
+## Health and wellness
 
 ### Forja
 
@@ -151,8 +88,6 @@ I designed and built an offline-first workout app with a guided mobile training 
   <a href="https://github.com/rfsants001/forja#screenshots"><img src="profile-assets/forja-treino-current.webp" width="245" alt="Mobile guided workout with sets and load" /></a>
 </details>
 
----
-
 ### HabitHub
 
 <a href="https://github.com/rfsants001/habithub"><img src="profile-assets/habithub-banner.webp" width="100%" alt="HabitHub banner showing the Today screen and weekly progress" /></a>
@@ -175,7 +110,75 @@ I built a self-hosted tracker with quick daily check-ins, weekly targets, contri
   <a href="https://github.com/rfsants001/habithub#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/habithub/main/docs/preview-mobile.webp" width="300" alt="HabitHub weekly goals and check-ins in a mobile browser" /></a>
 </details>
 
----
+[Back to projects](#selected-projects)
+
+## Study and research
+
+### Grimório
+
+<a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/grimorio-moonlit-desk.png" width="100%" alt="Grimório’s moon and book emblem beside the Windows notebook editor" /></a>
+
+**A personal notebook for studying occult traditions.**
+
+I built a Windows app where readers can follow a study path, compare historical sources and keep illustrated Markdown pages in a local folder. A lunar calendar connects ritual records with the materials on hand. An optional AI tutor can review a passage or suggest what to study next.
+
+*TypeScript · React · Ant Design · Electron · Node.js*
+
+<p>
+  <a href="https://github.com/rfsants001/grimorio"><img src="profile-assets/landing/grimorio-repository.svg" width="209" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/grimorio#screenshots"><img src="profile-assets/landing/grimorio-screens.svg" width="205" height="39" alt="See the notebook" /></a>
+  <a href="https://github.com/rfsants001/grimorio#build-on-windows"><img src="profile-assets/landing/grimorio-windows.svg" width="205" height="39" alt="Build on Windows" /></a>
+</p>
+
+[Back to projects](#selected-projects)
+
+## Games and tabletop RPGs
+
+### Tandem
+
+<a href="https://github.com/rfsants001/tandem"><img src="profile-assets/tandem-landing-banner.png" width="100%" alt="Tandem’s mint pixel logo and the 3D character studio with a knight running" /></a>
+
+**Bring a friend into a single-player game.**
+
+I built a Windows app that checks a game build against available co-op mods, lets players preview animated characters and prepares a session over LAN or a private VPN. The compatibility view shows which interactions each mod can share.
+
+*TypeScript · Electron · Three.js · C#*
+
+<p>
+  <a href="https://github.com/rfsants001/tandem"><img src="profile-assets/landing/tandem-action-1.svg" width="192" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="profile-assets/landing/tandem-action-2.svg" width="244" height="39" alt="See Windows screenshots" /></a>
+  <a href="https://github.com/rfsants001/tandem#build-from-source"><img src="profile-assets/landing/tandem-action-3.svg" width="189" height="39" alt="Build from source" /></a>
+</p>
+
+<details>
+  <summary>See the game library and co-op session setup</summary>
+  <br />
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/arcade-library.png" width="100%" alt="Tandem’s Windows game library with sample data and a pixel-art museum" /></a>
+  <a href="https://github.com/rfsants001/tandem#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/tandem/main/assets/screenshots/lan-lobby.png" width="100%" alt="A sample host session with invite controls and save options" /></a>
+</details>
+
+### Babelforge
+
+<a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/babelforge-sunset.png" width="100%" alt="Babelforge — Translate PC and retro games. The pixel B logo and a traveler overlooking a castle at sunset beside the Windows game library." /></a>
+
+**Translate a game and share the patch.**
+
+I built a Windows app that checks which game files it can read, translates dialogue with AI and lets you review each line alongside the original. For supported PC games, it builds an offline installer. For retro games, it saves a patch and a separate copy to test in an emulator.
+
+*TypeScript · Angular · Electron · Rust*
+
+<p>
+  <a href="https://github.com/rfsants001/babelforge"><img src="profile-assets/landing/babelforge-repository.svg" width="194" height="39" alt="Explore repository" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="profile-assets/landing/babelforge-screens.svg" width="226" height="39" alt="See Windows screenshots" /></a>
+  <a href="https://github.com/rfsants001/babelforge#install-on-windows"><img src="profile-assets/landing/babelforge-windows.svg" width="190" height="39" alt="Install on Windows" /></a>
+</p>
+
+<details>
+  <summary>See translation progress and the editor</summary>
+  <br />
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/translation-complete.png" width="100%" alt="Babelforge project screen with a completed translation and provider settings" /></a>
+  <a href="https://github.com/rfsants001/babelforge#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/babelforge/main/assets/readme/dialogue-review.png" width="100%" alt="Babelforge editor comparing English and Brazilian Portuguese text" /></a>
+</details>
 
 ### Dungeon Forge
 
@@ -200,7 +203,7 @@ I built a D&D 2024 session tool with procedural SVG maps, encounter editing, a G
   <a href="https://github.com/rfsants001/dungeon-forge#telas"><img src="https://raw.githubusercontent.com/rfsants001/dungeon-forge/main/.github/assets/tela-jogadores.webp" width="100%" alt="Player display with an encounter revealed" /></a>
 </details>
 
----
+[Back to projects](#selected-projects)
 
 ## What I work with
 

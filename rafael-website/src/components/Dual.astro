@@ -1,0 +1,265 @@
+---
+import "../styles/dual.css";
+import { hashFor, pathFor } from "../lib/paths";
+import { profile } from "../lib/profile";
+import Tty from "./Tty.astro";
+import "../styles/tty.css";
+import Shell from "./Shell.astro";
+import AsciiObject from "./ascii/AsciiObject.astro";
+import AsciiField from "./ascii/AsciiField.astro";
+import { projects, repo, linkedin } from "../lib/content";
+interface Props {
+  en: boolean;
+}
+const { en } = Astro.props,
+  t = (pt: string, eng: string) => (en ? eng : pt);
+const links = [
+  ["inicio", t("Início", "Home")],
+  ["projetos", t("Projetos", "Projects")],
+  ["sobre", t("Sobre", "About")],
+  ["contato", t("Contato", "Contact")],
+];
+const bio = t(
+  "Desenvolvo aplicações web e mobile na CI&T. Fora do trabalho, crio ferramentas para devs, jogos e experimentos com IA.",
+  "I build web and mobile apps at CI&T. Outside work, I make developer tools, games and AI experiments.",
+);
+const cv = profile(en);
+---
+
+<Shell en={en}>
+  <script is:inline>
+    try {
+      if (localStorage.getItem("devx.ttyFont") === "vt")
+        document.documentElement.dataset.ttyFont = "vt";
+    } catch {}
+    if (!location.hash.startsWith("#visual/")) {
+      document.documentElement.dataset.mode = "terminal";
+      document.documentElement.dataset.boot = "pending";
+      setTimeout(() => {
+        if (document.documentElement.dataset.boot === "pending")
+          delete document.documentElement.dataset.boot;
+      }, 2100);
+    }
+  </script>
+  <AsciiField />
+  <div id="deck">
+    <Tty en={en} cv={cv} />
+    <header>
+      <a data-dest="inicio" href="#inicio" class="mark">
+        <span aria-hidden="true">▞</span> rafa.devx
+      </a>
+      <nav>
+        {links.map(([id, label]) => (
+          <a data-dest={id} href={"#" + id}>
+            {label}
+          </a>
+        ))}
+      </nav>
+      <div class="tools">
+        <a
+          id="lang"
+          href={import.meta.env.BASE_URL + (en ? "" : "en/")}
+          hreflang={en ? "pt-BR" : "en"}
+          aria-label={t("Switch to English", "Mudar para português")}
+          lang={en ? "pt-BR" : "en"}
+        >
+          {en ? "PT" : "EN"}
+        </a>
+        <button
+          id="motion"
+          aria-pressed="true"
+          aria-label={t("Animações", "Animations")}
+        >
+          Ⅱ
+        </button>
+        <button class="switcher" data-switch>
+          <span class="mono">◈ Visual</span>
+          <span class="neo">&gt;_ Terminal</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="rail">
+        <span>
+          DX—01 &nbsp; / &nbsp; <b id="route">~/{pathFor("inicio", en)}</b>
+        </span>
+        <span class="stripes"></span>
+        <span>
+          SP · BR &nbsp; <span id="mode">TERMINAL</span>
+        </span>
+      </div>
+      <section id="inicio">
+        <div class="hero">
+          <div class="copy">
+            <div class="kicker">
+              <span class="mono">rafa@devx:~$ whoami</span>
+              <span class="neo">01 // SOFTWARE ENGINEER</span>
+            </div>
+            <h1>
+              Rafael{" "}
+              <em>
+                Santos<span>.</span>
+              </em>
+            </h1>
+            <h2>
+              Full Stack Engineer
+              <span class="cursor" aria-hidden="true">
+                _
+              </span>
+            </h2>
+            <p>{bio}</p>
+            <div class="actions">
+              <a class="go" data-dest="projetos" href="#projetos">
+                {t("Ver projetos", "Projects")} ↗
+              </a>
+              <a data-dest="contato" href="#contato">
+                {t("Contato", "Contact")} →
+              </a>
+            </div>
+          </div>
+          <div class="art">
+            <div class="orbit neo" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="glyph">
+              <AsciiObject
+                shape="tandem"
+                ramp="dense"
+                speed={0.58}
+                label="Tandem"
+              />
+            </div>
+            <div class="legend">
+              <span>FIG. 01 / TANDEM</span>
+              <span>XYZ + 3D</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projetos">
+        <h2 class="headline">
+          {t("Projetos", "Projects")} <small>/ 08</small>
+        </h2>
+        <div class="catalog">
+          {projects.map(([n, pt, eng, stack, , slug], i) => (
+            <article data-project={slug}>
+              <div class="mini">
+                <AsciiObject shape={slug} ramp="dense" speed={0.6} fps={20} />
+                <a
+                  class="zoom"
+                  href={hashFor("visual", "projetos", en, slug)}
+                  aria-label={t("Ampliar " + n, "Enlarge " + n)}
+                >
+                  <span aria-hidden="true">+</span>
+                </a>
+              </div>
+              <div>
+                <small>
+                  0{i + 1} // {slug}
+                </small>
+                <h3>
+                  <a href={repo + slug}>{n} ↗</a>
+                </h3>
+                <p>{t(pt, eng)}</p>
+                <small>{stack}</small>
+              </div>
+            </article>
+          ))}
+        </div>
+        <button data-dest="projetos" id="all" hidden>
+          ← {t("Todos os projetos", "All projects")}
+        </button>
+      </section>
+      <section id="sobre">
+        <div class="about">
+          <div class="profile">
+            <div class="kicker">03 // {t("SOBRE MIM", "ABOUT ME")}</div>
+            <h2>
+              Rafael <span>Santos</span>
+              <i>.</i>
+            </h2>
+            <p class="role">{cv.role}</p>
+            <div class="stack">Angular · Java · Node.js · Ionic</div>
+            <p>{cv.pitch}</p>
+            <p>
+              {cv.tools}{" "}
+              <a
+                class="work-link"
+                href={hashFor("visual", "projetos", en, "gatewright")}
+              >
+                Gatewright
+              </a>{" "}
+              {cv.gatewright}
+            </p>
+            <p class="availability">
+              <span aria-hidden="true">▰</span> {cv.availability}
+            </p>
+            <div class="actions">
+              <a class="go" href={linkedin}>
+                {cv.action} ↗
+              </a>
+              <a data-dest="projetos" href="#projetos">
+                {cv.projects} →
+              </a>
+            </div>
+          </div>
+          <div class="career">
+            <h3>
+              {t("Experiência", "Experience")}{" "}
+              <span class="stripes" aria-hidden="true"></span>
+            </h3>
+            <ol>
+              {cv.jobs.map(({ time, company, work }) => (
+                <li>
+                  <div class="job-title">
+                    <h4>{company}</h4>
+                    <span>{time}</span>
+                  </div>
+                  <p>{work}</p>
+                </li>
+              ))}
+            </ol>
+            <div class="education">
+              <b>{t("Formação", "Education")}</b>
+              <p>{cv.education}</p>
+            </div>
+            <p class="personal">{cv.personal}</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato">
+        <div class="hero">
+          <div class="copy">
+            <div class="kicker">04 // {t("CONTATO", "CONTACT")}</div>
+            <h2 class="headline">{t("Vamos conversar?", "Let’s talk.")}</h2>
+            <p>
+              {t(
+                "Para conversar sobre uma vaga ou um projeto, me chame pelo LinkedIn.",
+                "For roles or project inquiries, send me a message on LinkedIn.",
+              )}
+            </p>
+            <div class="actions">
+              <a class="go" href={linkedin}>
+                LinkedIn ↗
+              </a>
+              <a href={repo}>GitHub ↗</a>
+              <a href="https://www.instagram.com/rafa.devx/">Instagram ↗</a>
+              <a href="https://medium.com/@rf.sants001">Medium ↗</a>
+            </div>
+          </div>
+          <div class="glyph">
+            <AsciiObject shape="d20" ramp="blocks" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <output id="log" hidden></output>
+  </div>
+  <canvas class="transfer" aria-hidden="true"></canvas>
+</Shell>
+<script>
+  import "../lib/terminal";
+</script>

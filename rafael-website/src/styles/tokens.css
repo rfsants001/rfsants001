@@ -1,0 +1,37 @@
+:root {
+  --mono: Plex, monospace;
+  --display: Departure, monospace;
+  --t12: 0.75rem;
+  --t14: 0.875rem;
+  --t16: 1rem;
+  --t20: 1.25rem;
+  --t24: 1.5rem;
+  --t32: 2rem;
+  --t48: 3rem;
+  --t72: 4.5rem;
+  --s1: 0.5rem;
+  --s2: 1rem;
+  --s3: 1.5rem;
+  --s4: 2rem;
+  --s5: 2.5rem;
+  --s6: 3rem;
+  --s8: 4rem;
+  --s10: 5rem;
+  --s12: 6rem;
+  --thin: 1px;
+  --thick: 2px;
+  --radius: 0;
+  --background: -1;
+  --content: 1;
+  --overlay: 5;
+  --crt: 7;
+  --modal: 10;
+  --toast: 12;
+  --dur-instant: 80ms;
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 480ms;
+  --dur-boot: 1200ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-steps: steps(4, end);
+}

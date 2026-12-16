@@ -1,0 +1,172 @@
+---
+import { pathFor } from "../lib/paths";
+import type { Profile } from "../lib/profile";
+import AsciiObject from "./ascii/AsciiObject.astro";
+import { projects, repo, linkedin } from "../lib/content";
+interface Props {
+  en: boolean;
+  cv: Profile;
+}
+const { en, cv } = Astro.props;
+const t = (p: string, e: string) => (en ? e : p);
+const rows = [
+  ["OS", "DevX GNU/Linux 1.0 (tty1)"],
+  ["Kernel", "6.12.0-devx / x86_64"],
+  ["Host", "Rafael Santos"],
+  [t("Cargo", "Role"), "Full Stack Engineer @ CI&T"],
+  ["Stack", "Angular · Java · Node.js"],
+  ["AI", "Codex · Claude Code · MCP"],
+  [t("Local", "Location"), "São Paulo, BR"],
+  ["Uptime", "00:00:00"],
+];
+---
+
+<div id="tty" lang={en ? "en" : "pt-BR"}>
+  <div class="glass">
+    <div class="sweep" aria-hidden="true"></div>
+    <div id="startup" hidden aria-hidden="true">
+      <pre id="bootlines"></pre>
+      <span class="block">█</span>
+    </div>
+    <div id="session">
+      <div id="welcome">
+        <div class="tty-banner">
+          <span>DevX GNU/Linux 1.0 &nbsp; devx tty1</span>
+          <button
+            data-key={en ? "lang pt" : "lang en"}
+            lang={en ? "pt-BR" : "en"}
+            aria-label={t("Switch to English", "Mudar para português")}
+          >
+            [{en ? "PT" : "EN"}]
+          </button>
+        </div>
+        <div>
+          devx login: <b>rafa</b>
+        </div>
+        <div class="dim" id="login"></div>
+        <div class="echo">
+          rafa@devx:~$ <b>fastfetch</b>
+        </div>
+        <div class="fetch">
+          <div class="phosphor">
+            <AsciiObject
+              shape="code"
+              speed={0.48}
+              fps={24}
+              ramp="dense"
+              interactive={false}
+            />
+          </div>
+          <div class="facts">
+            <b class="identity">rafa@devx</b>
+            {rows.map(([key, value], i) => (
+              <div class="pair">
+                <b>{key}</b>
+                <span id={i === 7 ? "uptime" : undefined}>{value}</span>
+              </div>
+            ))}
+            <div class="palette" aria-hidden="true">
+              {Array.from({ length: 10 }, (_, i) => (
+                <i style={"opacity:" + (i + 1) / 10}></i>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div class="echo">
+          rafa@devx:~$ <b>cat README.txt</b>
+        </div>
+        <div>
+          {t(
+            "Bem-vindo ao meu portfólio. Digite",
+            "Welcome to my portfolio. Type",
+          )}{" "}
+          <button data-key="help">help</button>{" "}
+          {t("para listar os comandos.", "to list commands.")}
+        </div>
+        <div class="shortcuts">
+          {["projetos", "sobre", "contato"].map((id) => (
+            <button data-key={pathFor(id, en)}>[{pathFor(id, en)}]</button>
+          ))}
+          <button data-key="visual">[visual]</button>
+        </div>
+      </div>
+      <div id="scrollback" role="log" aria-live="polite"></div>
+      <form id="line" autocomplete="off">
+        <label id="prefix" for="entry">
+          rafa@devx:~$
+        </label>
+        <div id="edit">
+          <input
+            id="entry"
+            aria-label={t("Digite um comando", "Enter command")}
+            maxlength="100"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            autocorrect="off"
+            enterkeyhint="go"
+          />
+          <span class="block" id="caret" aria-hidden="true"></span>
+        </div>
+        <button type="submit" aria-label={t("Executar", "Run")}>
+          ↵
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="chassis" aria-hidden="true">
+    <span>RAFA · DEVX &nbsp; // &nbsp; VT–01</span>
+    <i></i>
+    <span>POWER ●</span>
+  </div>
+  <template id="files">
+    {projects.map(([name, pt, eg, stack, , slug], i) => (
+      <div data-file={slug}>
+        <button data-key={"open " + slug}>
+          {String(i + 1).padStart(2, "0")} {name}
+        </button>{" "}
+        &nbsp; {t(pt, eg)}
+        <div class="details dim">
+          {stack} &nbsp; <a href={repo + slug}>GitHub ↗</a>
+        </div>
+      </div>
+    ))}
+  </template>
+  <template id="resume">
+    <div class="tty-cv">
+      <b>Rafael Santos</b> · {cv.role}
+      <div class="dim">Angular · Java · Node.js · Ionic · Capacitor</div>
+      <div class="record">{cv.pitch}</div>
+      <div>
+        {t("IA", "AI")} · Codex · MCP ·{" "}
+        <button data-key="open gatewright">Gatewright</button>
+      </div>
+      <div class="record">{cv.availability}</div>
+      <div class="shortcuts">
+        <a href={linkedin}>{cv.action} ↗</a>
+        <button data-key={pathFor("projetos", en)}>
+          [{pathFor("projetos", en)}]
+        </button>
+      </div>
+      {cv.jobs.map(({ time, company, work, brief }) => (
+        <div class="record">
+          <b>{company}</b> <span class="dim">/ {time}</span>
+          <div>{brief ?? work}</div>
+        </div>
+      ))}
+      <div>
+        {t("Formação", "Education")} · {cv.education}
+      </div>
+    </div>
+  </template>
+
+  <template id="social">
+    <div>{t("Vamos conversar?", "Let’s talk.")}</div>
+    <div class="shortcuts">
+      <a href={linkedin}>LinkedIn ↗</a>
+      <a href={repo}>GitHub ↗</a>
+      <a href="https://www.instagram.com/rafa.devx/">Instagram ↗</a>
+      <a href="https://medium.com/@rf.sants001">Medium ↗</a>
+    </div>
+  </template>
+</div>

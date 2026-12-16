@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="209" height="39" viewBox="0 0 209 39" role="img" aria-label="See desktop screens">
-  <g shape-rendering="crispEdges">
-    <path fill="#285248" d="M4 3H205v2h2v2h2v28h-2v2h-2v2H4v-2H2v-2H0V7h2V5h2z"/>
-    <path fill="#71e4bc" d="M4 0H205v2h2v2h2v28h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
-    <path fill="#25202d" d="M5 1H204v2h2v2h2v26h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/>
-    <path transform="translate(17 10)" fill="#89efca" fill-rule="evenodd" d="M0 0h16v12h-7v2h3v2H4v-2h3v-2H0zm2 2v8h12V2zM4 5h2v3H4zm3-2h2v5H7zm3 3h2v2h-2z"/>
-  </g>
-  <text x="116.5" y="23.3" text-anchor="middle" fill="#89efca" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14">See desktop screens</text>
+  <rect x=".5" y=".5" width="208" height="38" rx="8" fill="#283452" stroke="#e58c64"/>
+  <path transform="translate(21 19.5)" d="M-8 1H8L5 5H-5ZM0 1V-8L6-2H0M-7 8Q-4 6 0 8T7 8" fill="none" stroke="#ffad79" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#fff6ea">See desktop screens</text>
 </svg>

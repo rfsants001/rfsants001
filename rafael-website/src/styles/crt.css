@@ -1,0 +1,42 @@
+/* The terminal has its own CRT pass clipped to the glass, not the case. */
+html[data-crt="on"]:not([data-theme="paper"]):where(
+    :not([data-mode="terminal"])
+  ) {
+  & :is(h1, h2, .display) {
+    text-shadow: 0 0 12px var(--glow);
+  }
+  & body:after,
+  & body:before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: var(--crt);
+  }
+  & body:after {
+    background:
+      repeating-linear-gradient(transparent 0 3px, rgb(0 0 0/0.06) 3px 4px),
+      radial-gradient(transparent 67%, rgb(0 0 0/0.14)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.035' d='M0 0H150V150H0z'/%3E%3C/svg%3E");
+    animation: pulse 2s infinite alternate;
+  }
+  & body:before {
+    height: 12vh;
+    background: linear-gradient(transparent, var(--glow), transparent);
+    opacity: 0.06;
+    animation: refresh 17s linear infinite;
+  }
+}
+@keyframes pulse {
+  to {
+    opacity: 0.98;
+  }
+}
+@keyframes refresh {
+  from {
+    transform: translateY(-15vh);
+  }
+  to {
+    transform: translateY(100vh);
+  }
+}

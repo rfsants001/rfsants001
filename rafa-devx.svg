@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="32" height="32" role="img" aria-label="rafa.devx">
+  <defs>
+    <linearGradient id="amber" x2="0" y2="100%">
+      <stop stop-color="#ffd05b"/>
+      <stop offset="1" stop-color="#ff9500"/>
+    </linearGradient>
+  </defs>
+  <rect width="16" height="16" rx="3.5" fill="#0b0906"/>
+  <path fill="url(#amber)" d="M3 4h2v2H4v1H3v2h1v1h1v2H3v-2H2V9H1V7h1V6h1zM13 4h-2v2h1v1h1v2h-1v1h-1v2h2v-2h1V9h1V7h-1V6h-1z"/>
+  <path fill="#fff0bc" d="M9 2h2v2h-1v3H9v2H8v3H7v2H5v-2h1V9h1V7h1V4h1z"/>
+</svg>

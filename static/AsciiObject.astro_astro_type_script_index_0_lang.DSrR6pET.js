@@ -1,0 +1,1 @@
+import{t as e}from"./render-canvas.CP34MPD5.js";document.querySelectorAll(`canvas[data-shape]`).forEach(e);

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="39" viewBox="0 0 117 39" role="img" aria-label="Intel Mac">
+  <rect x=".5" y=".5" width="116" height="38" rx="8" fill="#1c2117" stroke="#758d49"/>
+  <path transform="translate(21 19.5)" d="M0-4C-7-8-10 1-5 7C-3 10-1 7 0 7C3 7 5 11 8 3C4 1 5-3 7-4C4-7 2-5 0-4ZM0-5Q0-9 4-10Q4-6 0-5Z" fill="#ceff45"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#f6f7f2">Intel Mac</text>
+</svg>

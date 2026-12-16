@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="193" height="39" viewBox="0 0 193 39" role="img" aria-label="Install HabitHub">
-  <rect x=".5" y=".5" width="192" height="38" rx="8" fill="#244134" stroke="#79ae78"/>
-  <path transform="translate(21 19.5)" d="M-7 0L-2 5 7-5M7 0A8 8 0 1 1 2-8" fill="none" stroke="#a8d896" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#fff6ea">Install HabitHub</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="39" viewBox="0 0 137 39" role="img" aria-label="Watch tour">
+  <rect x=".5" y=".5" width="136" height="38" rx="8" fill="#1c2117" stroke="#758d49"/>
+  <path transform="translate(21 19.5)" d="M-5-7L7 0 -5 7Z" fill="none" stroke="#ceff45" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#f6f7f2">Watch tour</text>
 </svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="209" height="39" viewBox="0 0 209 39" role="img" aria-label="Explore repository">
-  <rect x=".5" y=".5" width="208" height="38" rx="8" fill="#a8d896" stroke="#79ae78"/>
-  <path transform="translate(21 19.5)" d="M-7 0L-2 5 7-5M7 0A8 8 0 1 1 2-8" fill="none" stroke="#14261f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#14261f">Explore repository</text>
+  <rect x=".5" y=".5" width="208" height="38" rx="8" fill="#ceff45" stroke="#acd737"/>
+  <path transform="translate(21 19.5)" d="M-8 5 L-4 -6 M-4 5 L0 -6 M1 1 L4 4 L9 -5" fill="none" stroke="#11130e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="39" y="24.5" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#11130e">Explore repository</text>
 </svg>

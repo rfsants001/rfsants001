@@ -90,24 +90,31 @@ I designed and built an offline-first workout app with a guided mobile training 
 
 ### HabitHub
 
-<a href="https://github.com/rfsants001/habithub"><img src="profile-assets/habithub-banner.webp" width="100%" alt="HabitHub banner showing the Today screen and weekly progress" /></a>
+<a href="https://github.com/rfsants001/habithub"><img src="https://raw.githubusercontent.com/rfsants001/habithub/85a84483ab07677afd98fc33d15c72d406d29412/.github/assets/pulse.png" width="100%" alt="HabitHub Pulse — Your habits, at your pace." /></a>
 
-**Track habits on infrastructure you control.**
+**Track daily habits and weekly goals on your own device.**
 
-I built a self-hosted tracker with quick daily check-ins, weekly targets, contribution-style history and portable backups. It works in a mobile browser.
+I built HabitHub for Windows, macOS and the self-hosted web. Log a workout, track how much water you drink and see a year of check-ins on a heatmap. Switch between English and Brazilian Portuguese without changing your habit names or notes.
 
-*React · TypeScript · Fastify · SQLite*
+*React · TypeScript · Electron · Fastify · SQLite*
 
 <p>
   <a href="https://github.com/rfsants001/habithub"><img src="profile-assets/landing/habithub-action-1.svg" width="209" height="39" alt="Explore repository" /></a>
-  <a href="https://github.com/rfsants001/habithub#install"><img src="profile-assets/landing/habithub-action-2.svg" width="193" height="39" alt="Install HabitHub" /></a>
+  <a href="https://github.com/rfsants001/habithub#see-habithub-in-action"><img src="profile-assets/landing/habithub-action-2.svg" width="137" height="39" alt="Watch the English tour" /></a>
+  <a href="https://github.com/rfsants001/habithub/releases/download/v0.2.1/HabitHub-Windows-x64-Setup.exe"><img src="profile-assets/landing/habithub-action-3.svg" width="148" height="39" alt="Download HabitHub for Windows x64" /></a>
+  <a href="https://github.com/rfsants001/habithub/releases/download/v0.2.1/HabitHub-macOS-arm64.zip"><img src="profile-assets/landing/habithub-action-4.svg" width="145" height="39" alt="Download HabitHub for Mac with Apple Silicon" /></a>
+  <a href="https://github.com/rfsants001/habithub/releases/download/v0.2.1/HabitHub-macOS-x64.zip"><img src="profile-assets/landing/habithub-action-5.svg" width="117" height="39" alt="Download HabitHub for Intel Mac" /></a>
 </p>
 
 <details>
-  <summary>See habit tracking on desktop and mobile</summary>
-  <br />
-  <a href="https://github.com/rfsants001/habithub#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/habithub/main/docs/preview.png" width="100%" alt="HabitHub Today screen on desktop" /></a>
-  <a href="https://github.com/rfsants001/habithub#screenshots"><img src="https://raw.githubusercontent.com/rfsants001/habithub/main/docs/preview-mobile.webp" width="300" alt="HabitHub weekly goals and check-ins in a mobile browser" /></a>
+  <summary>Watch the English tour and see the mobile dashboard</summary>
+
+https://github.com/user-attachments/assets/3d48a365-8fc3-47b5-976e-bb6323f382eb
+
+At **0:49**, the tour shows how to switch languages in **Organize → Preferences → Language**.
+
+<a href="https://raw.githubusercontent.com/rfsants001/habithub/85a84483ab07677afd98fc33d15c72d406d29412/.github/assets/mobile.png"><img src="https://raw.githubusercontent.com/rfsants001/habithub/85a84483ab07677afd98fc33d15c72d406d29412/.github/assets/mobile.png" width="245" alt="HabitHub on mobile with daily check-ins, a water goal and a weekly activity chart" /></a>
+
 </details>
 
 [Back to projects](#selected-projects)
